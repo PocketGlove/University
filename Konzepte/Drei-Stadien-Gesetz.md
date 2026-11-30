@@ -4,4 +4,4 @@
 #### Metaphysisch
 - Alle Fragen der Gesellschaft über die Welt werden durch abstrakte Wesenheiten (z.B wie die Natur) beobachtet. Man führt experimente durch und merkt was, wo und wann passiert.
 #### Positiv
-- Alle Fragen der Gesellschaft über die Welt werden durch Beobachtung, empyrische Forschungen und Daten beantwortet. Es gibt keine höcheren Wesen.
+- Alle Fragen der Gesellschaft über die Welt werden durch Beobachtung, empyrische Forschungen und Daten beantwortet. Es gibt keine höheren Wesen.
