@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Einführung in der Soiziolgie/8. Diskurse & Praktiken.md",
+                "file": "Grundlagen sozialwissenschaftlicher Methodologie/6. Das Experiment als Methode in der empirischen Sozialwissenschaft.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "8. Diskurse & Praktiken"
+              "title": "6. Das Experiment als Methode in der empirischen Sozialwissenschaft"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "max weber",
+                "query": "performa",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 306.81640625,
-    "collapsed": true
+    "width": 306.81640625
   },
   "right": {
     "id": "b6bcf1e6f7f1d11d",
@@ -237,6 +236,8 @@
   },
   "active": "41027fded3a7e394",
   "lastOpenFiles": [
+    "Grundlagen sozialwissenschaftlicher Methodologie/5. Meinungsforschung und Wahlforschung.md",
+    "Grundlagen sozialwissenschaftlicher Methodologie/6. Das Experiment als Methode in der empirischen Sozialwissenschaft.md",
     "Einführung in der Soiziolgie/8. Diskurse & Praktiken.md",
     "Diskurse.md",
     "Praktiken.md",
@@ -248,9 +249,7 @@
     "Ungleichheiten.md",
     "Differenzen.md",
     "Einführung in der Soiziolgie/6. Macht und Herrschaft.md",
-    "Grundlagen sozialwissenschaftlicher Methodologie/6. Das Experiment als Methode in der empirischen Sozialwissenschaft.md",
     "Konzepte/Hypothese.md",
-    "Grundlagen sozialwissenschaftlicher Methodologie/5. Meinungsforschung und Wahlforschung.md",
     "Konzepte/Kausalität.md",
     "Konzepte/Korrelation.md",
     "Konzepte/Korrelation und Kausalität.canvas",
