@@ -1,0 +1,6 @@
+- eine Menge von Aussagen, die zusammengehören
+- kulturelles Sprechen: verbal, schriftlich, visuell, architektonisch 
+- Explizites Wissen 
+- Methode: Diskursanalyse 
+- [[Diskurse]] produzieren [[Soziale Wirklichkeit]]
+- [[Diskurse]] als fundamental für [[Praktiken]]

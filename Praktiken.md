@@ -1,0 +1,7 @@
+- "von einem praktischen [[Verstehen]] zusammengehaltene Verhaltensroutinen"
+- soziales Tun 
+- Impliziertes Wissen 
+- Materiell: verkörpert & verdinglicht 
+- Methode: [[Ethnographie]]
+- [[Praktiken]] produzieren [[Soziale Wirklichkeit]]
+- [[Diskurse]] als Überbau von [[Praktiken]]
