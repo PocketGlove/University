@@ -1,0 +1,53 @@
+{
+	"nodes":[
+		{
+			"id":"89231da94acbe7f7",
+			"type":"text",
+			"text":"**Parallelisierung**\nGruppen nach bekannten Merkmalen gleich zusammensetzen\n",
+			"styleAttributes":{"textAlign":"center"},
+			"x":-360,
+			"y":80,
+			"width":220,
+			"height":140,
+			"color":"5"
+		},
+		{
+			"id":"4134653c7d97d902",
+			"type":"text",
+			"text":"**Elimination**\nStörquelle ausschalten\n",
+			"styleAttributes":{"textAlign":"center"},
+			"x":-360,
+			"y":-90,
+			"width":220,
+			"height":140,
+			"color":"5"
+		},
+		{
+			"id":"1d3bce269b961046",
+			"type":"text",
+			"text":"**Konstanthalten**\nfür alle gleich \n",
+			"styleAttributes":{"textAlign":"center"},
+			"x":-100,
+			"y":-90,
+			"width":220,
+			"height":140,
+			"color":"5"
+		},
+		{
+			"id":"d99f760c6c791b9a",
+			"type":"text",
+			"text":"**Randomisierung**\nZufallszuteilung:\ngleich auch unbekannte Störvariable aus\n",
+			"styleAttributes":{"textAlign":"center"},
+			"x":-100,
+			"y":80,
+			"width":220,
+			"height":140,
+			"color":"1"
+		}
+	],
+	"edges":[],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}
