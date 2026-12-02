@@ -1,0 +1,3 @@
+- natürliche Alltagssituation, in die gezielt eingegriffen wird
+- Teilnehmende wissen meist nicht, dass sie Teil eines Experiments sind
+- weniger Kontrolle über Störvariablen

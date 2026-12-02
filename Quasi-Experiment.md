@@ -1,0 +1,3 @@
+- keine Zufallszuteilung: Verlgelich "natürlicher" Gruppen 
+- z.B Schulen mit und ohne neues Förderprogramm 
+- Gruppen können sich auch in anderem unterscheiden
