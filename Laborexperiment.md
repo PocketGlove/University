@@ -1,0 +1,3 @@
+- künstliche, von Forschenden geschaffene Situation 
+- Bedingungen gut kontrollierbar
+- Teilnehmende wissen, dass sie untersucht werden
