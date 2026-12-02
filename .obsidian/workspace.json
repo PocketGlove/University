@@ -34,9 +34,26 @@
               "icon": "lucide-file",
               "title": "6. Das Experiment als Methode in der empirischen Sozialwissenschaft"
             }
+          },
+          {
+            "id": "c862021e294760a1",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Die Grundidee des Experiments.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Die Grundidee des Experiments"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -250,11 +267,12 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "c319c03c5ddade58",
+  "active": "c862021e294760a1",
   "lastOpenFiles": [
+    "Grundlagen sozialwissenschaftlicher Methodologie/6. Das Experiment als Methode in der empirischen Sozialwissenschaft.md",
+    "Die Grundidee des Experiments.canvas",
     "Grundlagen sozialwissenschaftlicher Methodologie/5. Meinungsforschung und Wahlforschung.md",
     "Einführung in der Soiziolgie/4. Die soziale Konstruktion der Wirklichkeit II.md",
-    "Grundlagen sozialwissenschaftlicher Methodologie/6. Das Experiment als Methode in der empirischen Sozialwissenschaft.md",
     "Grundlagen sozialwissenschaftlicher Methodologie/7. Die Suche nach Unterschieden und Gemeinsamkeiten.md",
     "Grundlagen sozialwissenschaftlicher Methodologie/4. Grundlagen ethnographischer Arbeitsweise.md",
     "Grundlagen sozialwissenschaftlicher Methodologie/3. Soziographie- Abbildung sozialer Phänomene.md",
@@ -278,7 +296,6 @@
     "Konzepte/Strukturebenen sozialer Ungleichheiten.canvas",
     "Konzepte/Ungleichheiten.md",
     "Konzepte/Differenzen.md",
-    "Konzepte/Hypothese.md",
     "Konzepte/Korrelation und Kausalität.canvas",
     "Unbenannt.base",
     "Konzepte/Die Colemansche Badewanne.canvas",
@@ -288,7 +305,6 @@
     "Konzepte/Deduktion im Forschungsprozess.canvas",
     "Konzepte/Qualitative und quantitative Forschung kombinieren.canvas",
     "Konzepte/Deduktion.canvas",
-    "Konzepte/Theorie-Empirie-Zirkel.canvas",
     "Grundlagen sozialwissenschaftlicher Methodologie",
     "Wissenschaftstheorie und -geschichte",
     "Unbenannt",
