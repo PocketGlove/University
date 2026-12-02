@@ -11,14 +11,10 @@
             "id": "7b926fd6e5731f47",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "QUIZ.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "QUIZ"
+              "title": "Neuer Tab"
             }
           }
         ]
@@ -83,7 +79,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 306.81640625
+    "width": 306.81640625,
+    "collapsed": true
   },
   "right": {
     "id": "b6bcf1e6f7f1d11d",
@@ -236,8 +233,8 @@
   },
   "active": "7b926fd6e5731f47",
   "lastOpenFiles": [
-    "Einführung in der Soiziolgie/8. Diskurse & Praktiken.md",
     "QUIZ.md",
+    "Einführung in der Soiziolgie/8. Diskurse & Praktiken.md",
     "Einführung in der Soiziolgie/7.  Ungleichheiten und Differenzen.md",
     "Einführung in der Soiziolgie/6. Macht und Herrschaft.md",
     "Einführung in der Soiziolgie/5. Gesellschaft & Individuum.md",
