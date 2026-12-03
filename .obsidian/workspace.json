@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 306.81640625
+    "width": 306.81640625,
+    "collapsed": true
   },
   "right": {
     "id": "b6bcf1e6f7f1d11d",
@@ -234,7 +235,7 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "88082b3cfe00c00c",
+  "active": "7b926fd6e5731f47",
   "lastOpenFiles": [
     "Grundlagen sozialwissenschaftlicher Methodologie/7. Die Suche nach Unterschieden und Gemeinsamkeiten.md",
     "Grundlagen sozialwissenschaftlicher Methodologie/6. Das Experiment als Methode in der empirischen Sozialwissenschaft.md",
