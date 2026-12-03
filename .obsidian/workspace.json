@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 306.81640625,
-    "collapsed": true
+    "width": 306.81640625
   },
   "right": {
     "id": "b6bcf1e6f7f1d11d",
@@ -235,16 +234,16 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "7b926fd6e5731f47",
+  "active": "88082b3cfe00c00c",
   "lastOpenFiles": [
     "Grundlagen sozialwissenschaftlicher Methodologie/7. Die Suche nach Unterschieden und Gemeinsamkeiten.md",
     "Grundlagen sozialwissenschaftlicher Methodologie/6. Das Experiment als Methode in der empirischen Sozialwissenschaft.md",
-    "Quasi-Experiment.md",
-    "Feldexperiment.md",
-    "Versuchplan und Kontrolle von Störvariablen.canvas",
-    "Laborexperiment.md",
+    "Konzepte/Quasi-Experiment.md",
+    "Konzepte/Feldexperiment.md",
+    "Konzepte/Versuchplan und Kontrolle von Störvariablen.canvas",
+    "Konzepte/Laborexperiment.md",
     "Versuchplan und Kontrolle von Störvariablen.md",
-    "Die Grundidee des Experiments.canvas",
+    "Konzepte/Die Grundidee des Experiments.canvas",
     "Grundlagen sozialwissenschaftlicher Methodologie/5. Meinungsforschung und Wahlforschung.md",
     "Einführung in der Soiziolgie/4. Die soziale Konstruktion der Wirklichkeit II.md",
     "Grundlagen sozialwissenschaftlicher Methodologie/4. Grundlagen ethnographischer Arbeitsweise.md",
