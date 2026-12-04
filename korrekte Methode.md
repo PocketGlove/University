@@ -1,0 +1,6 @@
+- Ablösung des Sensualismus: Die subjektive Wahrnehmung wird durch ein objektives Verfahren – die wissenschaftliche Methode – ersetzt.
+- Logik als Methodik: Wissenschaftstheorie beschäftigt sich nicht mit den psychischen Leistungen des Subjekts, sondern mit den formalen Regeln der Beobachtung und des Schlussfolgerns.
+- Gleichförmigkeit der Natur: Natur und soziale Wirklichkeit sind gleichermaßen gleichförmig und kausal geordnet; daher gelten für beide dieselben Erkenntnisregeln.
+- Wissenschaft als Verfahren _aktiver Induktion_ durch Beobachtung und Experiment.
+- Wo Induktion nicht ausreicht, wird sie durch Deduktion ergänzt.
+- Vertrauen in die „korrekte Methode“: Die methodisch kontrollierte Beobachtung und der systematische Vergleich garantieren den verlässlichen Kontakt zur Wirklichkeit und sichern objektive Erkenntnis.

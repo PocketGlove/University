@@ -1,0 +1,3 @@
+- Prinzip: Vergleich verschiedener Fälle, in denen die zu untersuchende Erscheinung stattfindet.
+- Logische Regel: Wenn zwei oder mehr Fälle eines Phänomens nur eine einzige Bedingung gemeinsam haben (während sie sich in allen anderen Umständen unterscheiden), ist dieser übereinstimmende Umstand die Ursache (oder Wirkung) der Erscheinung.
+- Funktion: Herausfiltern der unveränderlichen gemeinsamen Bedingung über heterogene Fälle hinweg.

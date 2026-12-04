@@ -1,0 +1,3 @@
+- Prinzip: Vergleich von Fällen, in denen die Erscheinung stattfindet, mit in anderer Beziehung möglichst ähnlichen Fällen, in denen sie nicht stattfindet.
+- Logische Regel: Unterscheiden sich zwei Situationen nur durch das Hinzutreten oder Fehlen eines einzigen Faktors (wobei das Phänomen nur bei Anwesenheit dieses Faktors auftritt), so ist dieser Faktor die Ursache bzw. ein notwendiger Teil der Ursache.
+- Wissenschaftstheoretische Bedeutung: Logisches Fundament des klassischen Experiments (Experimental- vs. Kontrollgruppe: gezieltes Variieren von X bei Konstanthalten aller übrigen Störvariablen).

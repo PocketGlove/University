@@ -2,5 +2,8 @@
 - Wo Induktion nicht ausreicht, wird sie durch Deduktion ergänzt 
 - Experimentieren beruht wesentlich auf Vergleich 
 - [[Methode der Übereinstimmung]]
-- Methode des Unterschieds
-- Vertrauen in die "korrekte Methode"
+	![[Methode der Übereinstimmung]]
+- [[Methode des Unterschieds]]
+	![[Methode des Unterschieds]]
+- Vertrauen in die "[[korrekte Methode]]"
+	![[korrekte Methode]]
