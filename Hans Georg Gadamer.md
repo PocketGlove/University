@@ -1,0 +1,4 @@
+- [[Verstehen]] ist immer an Voraussetzungen gebunden
+- Dies gilt auch für naturwissenschaftliche Erkenntnis 
+- Die Voraussetzungen und Wirkungen von Interpretationen müssen selbst reflektiert werden 
+  -> [[Hermeneutik]] als allgemeines erkenntnistheoretisches Problem
