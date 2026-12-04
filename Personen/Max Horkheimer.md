@@ -1,0 +1,5 @@
+- Wissenschaft entsteht nicht unabhängig von Gesellschaft 
+- Themenwahl, Theoriewahl und Anwendung sind gesellschaftlich beeinflusst 
+- Kritik der "[[Traditionelle Theorie]]": Vorstellung wert- und kontextunabhängiger Erkenntnis 
+- Wissenschaft muss auch ihre eigenen gesellschaftlichen Bedingungen reflektieren
+  -> Wissenschaft ist selbst Teil gesellschaftlicher Verhältnisse
