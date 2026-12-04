@@ -1,0 +1,99 @@
+{
+	"nodes":[
+		{
+			"id":"f75c1bc76202d2d7",
+			"type":"text",
+			"text":"**Teile** \nWort, Satz, Äußerung",
+			"styleAttributes":{"textAlign":"center"},
+			"x":-360,
+			"y":-200,
+			"width":260,
+			"height":60,
+			"color":"5"
+		},
+		{
+			"id":"ff4e027bd923893d",
+			"type":"text",
+			"text":"**Ganzes** \nText, Interview ",
+			"styleAttributes":{"textAlign":"center"},
+			"x":-360,
+			"y":120,
+			"width":260,
+			"height":60,
+			"color":"5"
+		},
+		{
+			"id":"ae171ba81dff7594",
+			"type":"text",
+			"text":"**Vorannahmen** \nder Forschenden",
+			"styleAttributes":{"textAlign":"center"},
+			"x":400,
+			"y":-200,
+			"width":260,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"48c6c271df334a97",
+			"type":"text",
+			"text":"**Interpretationsergebnisse\n**",
+			"styleAttributes":{"textAlign":"center"},
+			"x":400,
+			"y":120,
+			"width":260,
+			"height":60,
+			"color":"1"
+		}
+	],
+	"edges":[
+		{
+			"id":"33dbc87b27ceed47",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"ff4e027bd923893d",
+			"fromSide":"left",
+			"toNode":"f75c1bc76202d2d7",
+			"toSide":"left",
+			"color":"5",
+			"label":"die Teile vom \nGanzen her \nverstehen"
+		},
+		{
+			"id":"6a942495430318d8",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromFloating":false,
+			"fromNode":"f75c1bc76202d2d7",
+			"fromSide":"right",
+			"toNode":"ff4e027bd923893d",
+			"toSide":"right",
+			"color":"5",
+			"label":"aus den Teilen\ndas Ganze\nverstehen "
+		},
+		{
+			"id":"cd7bacaf12e6916c",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"ae171ba81dff7594",
+			"fromSide":"right",
+			"toNode":"48c6c271df334a97",
+			"toSide":"right",
+			"color":"1",
+			"label":"Vorannahmen\nleiten die \nInterpretation"
+		},
+		{
+			"id":"1c446eedcebab9ad",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"48c6c271df334a97",
+			"fromSide":"left",
+			"toNode":"ae171ba81dff7594",
+			"toSide":"left",
+			"color":"1",
+			"label":"Ergebnisse\nkönnen die\nVorannahmen\nverändern"
+		}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}

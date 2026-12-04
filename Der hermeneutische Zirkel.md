@@ -1,0 +1,1 @@
+![[Der hermeneutische Zirkel.canvas]]

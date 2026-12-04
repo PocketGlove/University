@@ -1,3 +1,4 @@
 - Sinnzusammenhänge sind nicht unmittelbar zugänglich 
 - Sie müssen durch Interpretation erschlossen werden 
-- Interpretation geht von Prämissen/Vornahmen aus -> hermeneur
+- Interpretation geht von Prämissen/Vornahmen aus -> hermeneutisches Zirkel 
+- methodische Regeln sollen Interpretation kontrollieren und Irrtümer begrenzen 
