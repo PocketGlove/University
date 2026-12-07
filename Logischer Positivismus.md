@@ -1,0 +1,5 @@
+- Der Wiener Kreis
+- Zentrale Vertreter:
+	- [[Moritz Schlick]]
+	- [[Rudolf Carnap]]
+	- [[Otto Neura]]
