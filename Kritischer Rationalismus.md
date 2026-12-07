@@ -1,0 +1,1 @@
+![[Kritischer Rationalismus.canvas]]

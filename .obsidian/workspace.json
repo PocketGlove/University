@@ -22,6 +22,34 @@
             }
           },
           {
+            "id": "9a56332aba4721ba",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Kritischer Rationalismus.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Kritischer Rationalismus"
+            }
+          },
+          {
+            "id": "27548370547a579b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Kritischer Rationalismus.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Kritischer Rationalismus"
+            }
+          },
+          {
             "id": "b7a7035c2242b68c",
             "type": "leaf",
             "state": {
@@ -250,9 +278,13 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "b7a7035c2242b68c",
+  "active": "9a56332aba4721ba",
   "lastOpenFiles": [
     "Grundlagen sozialwissenschaftlicher Methodologie/8.  Grundpositionen sozialwissenschaftlicher Erkenntnis.md",
+    "Kritischer Rationalismus.canvas",
+    "Kritischer Rationalismus.md",
+    "Personen/Karl Popper.md",
+    "Konzepte/Das Induktionsproblem.md",
     "Otto Neurath.md",
     "Logischer Positivismus.md",
     "Moritz Schlick.md",
@@ -276,11 +308,7 @@
     "Konzepte/Quasi-Experiment.md",
     "Konzepte/Feldexperiment.md",
     "Konzepte/Versuchplan und Kontrolle von Störvariablen.canvas",
-    "Konzepte/Laborexperiment.md",
-    "Versuchplan und Kontrolle von Störvariablen.md",
     "Konzepte/Die Grundidee des Experiments.canvas",
-    "Grundlagen sozialwissenschaftlicher Methodologie/5. Meinungsforschung und Wahlforschung.md",
-    "Einführung in der Soiziolgie/4. Die soziale Konstruktion der Wirklichkeit II.md",
     "Konzepte/Strukturebenen sozialer Ungleichheiten.canvas",
     "Konzepte/Korrelation und Kausalität.canvas",
     "Unbenannt.base",
@@ -288,7 +316,6 @@
     "Konzepte/Dialektische Dreierbewegung.canvas",
     "Konzepte/Induktion.canvas",
     "Konzepte/Das deduktiv-nomologische Erklärungsmodell.canvas",
-    "Konzepte/Deduktion im Forschungsprozess.canvas",
     "Grundlagen sozialwissenschaftlicher Methodologie",
     "Wissenschaftstheorie und -geschichte",
     "Unbenannt",
