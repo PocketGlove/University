@@ -3,3 +3,4 @@
 - Poppers Antwort: Nein
   -> Grund dafür ist [[Das Induktionsproblem]] 
 	![[Das Induktionsproblem]]
+	

@@ -1,2 +1,4 @@
 - will [[Verstehen]], [[Erklären]], verändern und verbessern 
 - geht davon aus, dass Wissenschaft selbst Teil der Gesellschaft und damit nie wertfrei ist
+- Wissenschaft ist nicht neutral und lässt sich nicht auf quantitative Methoden reduzieren 
+- Vorwurf an die Gegenseite: Methodenfixierung ohne Selbstreflexion- ein "methodologisch halbierter Rationalismus"
