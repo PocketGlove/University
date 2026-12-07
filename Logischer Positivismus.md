@@ -2,4 +2,9 @@
 - Zentrale Vertreter:
 	- [[Moritz Schlick]]
 	- [[Rudolf Carnap]]
-	- [[Otto Neura]]
+	- [[Otto Neurath]]
+- Verbindung von Empirie und logischer Analyse 
+- Analyse wissenschaftlicher Aussagen: Unter welchen Bedingungen sind Aussagen empirisch überprüfbar 
+- erneute Abgrenzung von Metaphysik 
+- Ziel: eine einheitliche wissenschaftliche Sprache und Logik
+  -> Wie lassen sich wissenschaftliche Aussagen logisch und empirisch begründen?

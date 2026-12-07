@@ -1,0 +1,2 @@
+- in Wien geboren, im Austausch mit dem Wiener Kreis - aber zugleich dessen Kritiker 
+- Ausgangsfrage: Können 

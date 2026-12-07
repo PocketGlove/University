@@ -1,0 +1,5 @@
+- Mitglied der Wiener Kreises
+- Entwicklung einer Bildstatistik mit "sprechenden Zeichen"
+- Ziel: komplexe gesellschaftliche Daten verständlich und vergleichbar darstellen
+- spater: ISOTYPE- International System of Typographic Picture Education 
+  -> [[Wissenschaftliches Wissen]] soll nicht nur erzeugt, sondern auch zugänglich gemacht werden 
