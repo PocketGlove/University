@@ -22,6 +22,20 @@
             }
           },
           {
+            "id": "8c8d6aff595a61fc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Thomas Kuhn.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Thomas Kuhn"
+            }
+          },
+          {
             "id": "13217ef96ca1a3e0",
             "type": "leaf",
             "state": {
@@ -29,9 +43,9 @@
               "state": {
                 "file": "Zwischenbilanz.canvas",
                 "viewState": {
-                  "x": 482.7113922593902,
-                  "y": 278.91074757158265,
-                  "zoom": -0.6392060919070761
+                  "x": 511.9895095921596,
+                  "y": 138.46978390893617,
+                  "zoom": -1.035687361447153
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -73,7 +87,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "gada",
+                "query": "Hork",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -254,13 +268,14 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "13217ef96ca1a3e0",
+  "active": "8c8d6aff595a61fc",
   "lastOpenFiles": [
-    "Konzepte/Positivismus.md",
-    "Zwischenbilanz.canvas",
-    "**Positivismus**.md",
+    "Thomas Kuhn.md",
     "Grundlagen sozialwissenschaftlicher Methodologie/8.  Grundpositionen sozialwissenschaftlicher Erkenntnis.md",
+    "Zwischenbilanz.canvas",
     "Konzepte/Kritische Theorie.md",
+    "Konzepte/Positivismus.md",
+    "**Positivismus**.md",
     "Personen/Max Horkheimer.md",
     "Kritischer Rationalismus.md",
     "Personen/Karl Popper.md",
@@ -284,7 +299,6 @@
     "Personen/August Comte.md",
     "Wissenschaftstheorie und -geschichte/2. Die Bedeutung des sozialwissenschaftliches Wissens.md",
     "Grundlagen sozialwissenschaftlicher Methodologie/6. Das Experiment als Methode in der empirischen Sozialwissenschaft.md",
-    "Konzepte/Quasi-Experiment.md",
     "Konzepte/Versuchplan und Kontrolle von Störvariablen.canvas",
     "Konzepte/Die Grundidee des Experiments.canvas",
     "Konzepte/Strukturebenen sozialer Ungleichheiten.canvas",
