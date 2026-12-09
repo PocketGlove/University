@@ -29,9 +29,9 @@
               "state": {
                 "file": "Zwischenbilanz.canvas",
                 "viewState": {
-                  "x": 27.064450705249236,
-                  "y": 55.182416941307444,
-                  "zoom": 0
+                  "x": 482.7113922593902,
+                  "y": 278.91074757158265,
+                  "zoom": -0.6392060919070761
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -73,7 +73,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "performa",
+                "query": "gada",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -97,7 +97,8 @@
               "title": "Lesezeichen"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -255,7 +256,9 @@
   },
   "active": "13217ef96ca1a3e0",
   "lastOpenFiles": [
+    "Konzepte/Positivismus.md",
     "Zwischenbilanz.canvas",
+    "**Positivismus**.md",
     "Grundlagen sozialwissenschaftlicher Methodologie/8.  Grundpositionen sozialwissenschaftlicher Erkenntnis.md",
     "Konzepte/Kritische Theorie.md",
     "Personen/Max Horkheimer.md",
@@ -282,7 +285,6 @@
     "Wissenschaftstheorie und -geschichte/2. Die Bedeutung des sozialwissenschaftliches Wissens.md",
     "Grundlagen sozialwissenschaftlicher Methodologie/6. Das Experiment als Methode in der empirischen Sozialwissenschaft.md",
     "Konzepte/Quasi-Experiment.md",
-    "Konzepte/Feldexperiment.md",
     "Konzepte/Versuchplan und Kontrolle von Störvariablen.canvas",
     "Konzepte/Die Grundidee des Experiments.canvas",
     "Konzepte/Strukturebenen sozialer Ungleichheiten.canvas",
@@ -291,7 +293,6 @@
     "Konzepte/Die Colemansche Badewanne.canvas",
     "Konzepte/Dialektische Dreierbewegung.canvas",
     "Konzepte/Induktion.canvas",
-    "Konzepte/Das deduktiv-nomologische Erklärungsmodell.canvas",
     "Grundlagen sozialwissenschaftlicher Methodologie",
     "Wissenschaftstheorie und -geschichte",
     "Unbenannt",

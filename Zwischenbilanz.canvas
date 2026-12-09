@@ -1,67 +1,93 @@
 {
 	"nodes":[
 		{
-			"id":"8d9cccdfee8a6c14",
+			"id":"828410588819d61f",
 			"type":"text",
-			"text":"",
-			"styleAttributes":{},
-			"x":-320,
-			"y":-260,
-			"width":260,
-			"height":60
+			"text":"**[[Positivismus]] ([[August Comte]], [[John Stuart Mill]])**\nBeobachtung, Induktion, Einheitswissenschaft\n",
+			"styleAttributes":{"textAlign":"center"},
+			"x":-100,
+			"y":20,
+			"width":460,
+			"height":100,
+			"color":"5"
 		},
 		{
-			"id":"10d400d3d87484c4",
+			"id":"d56812d1a1db8c6f",
 			"type":"text",
-			"text":"",
-			"styleAttributes":{},
-			"x":-320,
-			"y":-140,
-			"width":260,
-			"height":60
+			"text":"**Wiener Kreis**\nVerifikation, logische Präzisierung\n",
+			"styleAttributes":{"textAlign":"center"},
+			"x":-100,
+			"y":200,
+			"width":460,
+			"height":100,
+			"color":"5"
 		},
 		{
-			"id":"3e9efed84de59377",
+			"id":"2562eb75c6f9f94f",
 			"type":"text",
-			"text":"",
-			"styleAttributes":{},
-			"x":-320,
-			"y":-20,
-			"width":260,
-			"height":60
+			"text":"**[[Kritischer Rationalismus]] ([[Karl Popper]]) **\nFalsifikation, Erkenntnis bleibt vorläufig\n",
+			"styleAttributes":{"textAlign":"center"},
+			"x":-100,
+			"y":380,
+			"width":460,
+			"height":100,
+			"color":"5"
 		},
 		{
-			"id":"68fd0c51aef7f18e",
+			"id":"6787c0f8d485474f",
 			"type":"text",
-			"text":"",
-			"styleAttributes":{},
-			"x":40,
-			"y":-260,
-			"width":260,
-			"height":60
+			"text":"**[[Hermeneutik]] ([[Wilhelm Dilthey]], [[Hans Georg Gadamer]])**\n[[Verstehen]] ist an Voraussetzungen gebunden",
+			"styleAttributes":{"textAlign":"center"},
+			"x":520,
+			"y":20,
+			"width":460,
+			"height":100,
+			"color":"1"
 		},
 		{
-			"id":"db73369e18d54ac3",
+			"id":"eb233ad8151be6b3",
 			"type":"text",
-			"text":"",
-			"styleAttributes":{},
-			"x":40,
-			"y":-140,
-			"width":260,
-			"height":60
-		},
-		{
-			"id":"2f8c5098cf6a2348",
-			"type":"text",
-			"text":"",
-			"styleAttributes":{},
-			"x":40,
-			"y":-20,
-			"width":260,
-			"height":60
+			"text":"**Ideologiekritik** ([[Karl Marx]])\ngesellschaftliche Bedingungen ",
+			"styleAttributes":{"textAlign":"center"},
+			"x":520,
+			"y":200,
+			"width":460,
+			"height":100,
+			"color":"1"
 		}
 	],
-	"edges":[],
+	"edges":[
+		{
+			"id":"a62af7a4ea085b86",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"828410588819d61f",
+			"fromSide":"bottom",
+			"toNode":"d56812d1a1db8c6f",
+			"toSide":"top",
+			"label":"Weiterentwicklung"
+		},
+		{
+			"id":"3d7b4206d0e90415",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"d56812d1a1db8c6f",
+			"fromSide":"bottom",
+			"toNode":"2562eb75c6f9f94f",
+			"toSide":"top",
+			"label":"Weiterentwicklung"
+		},
+		{
+			"id":"6fc437fae27e7bae",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"6787c0f8d485474f",
+			"fromSide":"left",
+			"toNode":"828410588819d61f",
+			"toSide":"right",
+			"label":"Kritik"
+		}
+	],
 	"metadata":{
 		"version":"1.0-1.0",
 		"frontmatter":{}
