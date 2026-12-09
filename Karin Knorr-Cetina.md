@@ -1,2 +1,5 @@
 - Blick auf die konkrete Herstellung [[Wissenschaftliches Wissen]]
-- Forschung folgt nicht einfach einem 
+- Forschung folgt nicht einfach einem vorgegebenen methodischen Ablauf 
+- wissenschaftliche Erkenntnisse entstehen durch praktische Entscheidungen und Prozesse 
+- teilnehmende Beobachtung in einem biochemischen Labor 
+  -> [[Wissenschaftliches Wissen]] wird in Forschungspraxis hergestellt

@@ -12,5 +12,5 @@
 - Methoden stützen such ausschließlich auf beobachtete Tatsachen, keine metaphysische Spekulation 
 - Wissen als Basis gesellschaftlicher Re-Organisation; Soziologie auch als Ersatz für die Religion
 # Soziologie vs soziale Physik
-- [[August Comte]] verwendete "soziale Physik" vor [[Adolphe Quételet]], grenzte sich aber ab und erfand den Begriff- Soziologie
-- Grund: [[Adolphe Quételet]] dachte probabilistisch, für [[August Comte]] mussten Gesetze der neuen Wissenschaft des Sozialen jedoch absolut gelten, wie die Gesetze der Naturwissenschaft 
+- [[Auguste Comte]] verwendete "soziale Physik" vor [[Adolphe Quételet]], grenzte sich aber ab und erfand den Begriff- Soziologie
+- Grund: [[Adolphe Quételet]] dachte probabilistisch, für [[Auguste Comte]] mussten Gesetze der neuen Wissenschaft des Sozialen jedoch absolut gelten, wie die Gesetze der Naturwissenschaft 
