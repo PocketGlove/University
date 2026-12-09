@@ -22,6 +22,20 @@
             }
           },
           {
+            "id": "039c354d8a2c6b54",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Karin Knorr-Cetina.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Karin Knorr-Cetina"
+            }
+          },
+          {
             "id": "8c8d6aff595a61fc",
             "type": "leaf",
             "state": {
@@ -33,6 +47,23 @@
               },
               "icon": "lucide-file",
               "title": "Thomas Kuhn"
+            }
+          },
+          {
+            "id": "9415e2a218a6d902",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Paradigmenwechsel.canvas",
+                "viewState": {
+                  "x": -71.52628345237163,
+                  "y": -40.895624326537146,
+                  "zoom": -0.019141957749648747
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Paradigmenwechsel"
             }
           },
           {
@@ -111,8 +142,7 @@
               "title": "Lesezeichen"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -268,14 +298,16 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "8c8d6aff595a61fc",
+  "active": "039c354d8a2c6b54",
   "lastOpenFiles": [
-    "Thomas Kuhn.md",
+    "Karin Knorr-Cetina.md",
     "Grundlagen sozialwissenschaftlicher Methodologie/8.  Grundpositionen sozialwissenschaftlicher Erkenntnis.md",
+    "Paradigmenwechsel.canvas",
+    "Thomas Kuhn.md",
     "Zwischenbilanz.canvas",
+    "**Positivismus**.md",
     "Konzepte/Kritische Theorie.md",
     "Konzepte/Positivismus.md",
-    "**Positivismus**.md",
     "Personen/Max Horkheimer.md",
     "Kritischer Rationalismus.md",
     "Personen/Karl Popper.md",
@@ -298,7 +330,6 @@
     "Methode des Unterschieds.md",
     "Personen/August Comte.md",
     "Wissenschaftstheorie und -geschichte/2. Die Bedeutung des sozialwissenschaftliches Wissens.md",
-    "Grundlagen sozialwissenschaftlicher Methodologie/6. Das Experiment als Methode in der empirischen Sozialwissenschaft.md",
     "Konzepte/Versuchplan und Kontrolle von Störvariablen.canvas",
     "Konzepte/Die Grundidee des Experiments.canvas",
     "Konzepte/Strukturebenen sozialer Ungleichheiten.canvas",
@@ -306,7 +337,6 @@
     "Unbenannt.base",
     "Konzepte/Die Colemansche Badewanne.canvas",
     "Konzepte/Dialektische Dreierbewegung.canvas",
-    "Konzepte/Induktion.canvas",
     "Grundlagen sozialwissenschaftlicher Methodologie",
     "Wissenschaftstheorie und -geschichte",
     "Unbenannt",
