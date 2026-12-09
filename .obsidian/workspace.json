@@ -79,8 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 306.81640625,
-    "collapsed": true
+    "width": 306.81640625
   },
   "right": {
     "id": "b6bcf1e6f7f1d11d",
@@ -231,15 +230,17 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "0e9143a9937f2a08",
+  "active": "88082b3cfe00c00c",
   "lastOpenFiles": [
-    "Wissenschaftstheorie und -geschichte/1. Entstehungs- und Entwicklungsgeschichten.md",
+    "1. Semester",
+    "STEOP",
+    "1. Semester/Wissenschaftstheorie und -geschichte/1. Entstehungs- und Entwicklungsgeschichten.md",
     "Konzepte/Zwischenbilanz.canvas",
     "Konzepte/Paradigmenwechsel.canvas",
     "Personen/Thomas Kuhn.md",
     "Personen/Karin Knorr-Cetina.md",
     "Personen/Auguste Comte.md",
-    "Grundlagen sozialwissenschaftlicher Methodologie/8.  Grundpositionen sozialwissenschaftlicher Erkenntnis.md",
+    "STEOP/Grundlagen sozialwissenschaftlicher Methodologie/8.  Grundpositionen sozialwissenschaftlicher Erkenntnis.md",
     "**Positivismus**.md",
     "Konzepte/Kritische Theorie.md",
     "Konzepte/Positivismus.md",
@@ -257,7 +258,7 @@
     "Konzepte/Der hermeneutische Zirkel.md",
     "Personen/Hans Georg Gadamer.md",
     "Personen/Karl Marx.md",
-    "Grundlagen sozialwissenschaftlicher Methodologie/7. Die Suche nach Unterschieden und Gemeinsamkeiten.md",
+    "STEOP/Grundlagen sozialwissenschaftlicher Methodologie/7. Die Suche nach Unterschieden und Gemeinsamkeiten.md",
     "Personen/Wilhelm Dilthey.md",
     "Personen/John Stuart Mill.md",
     "Konzepte/Methode der Übereinstimmung.md",
@@ -269,14 +270,13 @@
     "Unbenannt.base",
     "Konzepte/Die Colemansche Badewanne.canvas",
     "Konzepte/Dialektische Dreierbewegung.canvas",
-    "Grundlagen sozialwissenschaftlicher Methodologie",
-    "Wissenschaftstheorie und -geschichte",
-    "Unbenannt",
+    "STEOP/Grundlagen sozialwissenschaftlicher Methodologie",
+    "1. Semester/Wissenschaftstheorie und -geschichte",
     "Grundlagen wissenschaftlichen Arbeitens in der Soziologie",
     "Literatur",
-    "Wissenschaftstheorie und -geschichte",
+    "1. Semester/Wissenschaftstheorie und -geschichte",
     "Aktuelle gesellschaftliche Themen und Fragestellungen",
-    "Grundlagen sozialwissenschaftlicher Methodologie",
+    "STEOP/Grundlagen sozialwissenschaftlicher Methodologie",
     "Literatur"
   ]
 }
