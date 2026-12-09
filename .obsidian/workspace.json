@@ -4,101 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "21c26826870cb90a",
+        "id": "96f649560b8903fc",
         "type": "tabs",
         "children": [
           {
-            "id": "9d79819a38582e94",
+            "id": "0e9143a9937f2a08",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Wissenschaftstheorie und -geschichte/1. Entstehungs- und Entwicklungsgeschichten.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "1. Entstehungs- und Entwicklungsgeschichten"
-            }
-          },
-          {
-            "id": "841f9f2e5349dc21",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Personen/Auguste Comte.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Auguste Comte"
-            }
-          },
-          {
-            "id": "039c354d8a2c6b54",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Karin Knorr-Cetina.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Karin Knorr-Cetina"
-            }
-          },
-          {
-            "id": "8c8d6aff595a61fc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Thomas Kuhn.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Thomas Kuhn"
-            }
-          },
-          {
-            "id": "9415e2a218a6d902",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Paradigmenwechsel.canvas",
-                "viewState": {
-                  "x": -71.52628345237163,
-                  "y": -40.895624326537146,
-                  "zoom": -0.019141957749648747
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Paradigmenwechsel"
-            }
-          },
-          {
-            "id": "13217ef96ca1a3e0",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Zwischenbilanz.canvas",
-                "viewState": {
-                  "x": 511.9895095921596,
-                  "y": 138.46978390893617,
-                  "zoom": -1.035687361447153
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Zwischenbilanz"
+              "title": "Neuer Tab"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -132,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "august",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -156,8 +75,7 @@
               "title": "Lesezeichen"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -312,38 +230,37 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "841f9f2e5349dc21",
+  "active": "88082b3cfe00c00c",
   "lastOpenFiles": [
     "Wissenschaftstheorie und -geschichte/1. Entstehungs- und Entwicklungsgeschichten.md",
+    "Konzepte/Zwischenbilanz.canvas",
+    "Konzepte/Paradigmenwechsel.canvas",
+    "Personen/Thomas Kuhn.md",
+    "Personen/Karin Knorr-Cetina.md",
+    "Personen/Auguste Comte.md",
     "Grundlagen sozialwissenschaftlicher Methodologie/8.  Grundpositionen sozialwissenschaftlicher Erkenntnis.md",
-    "Karin Knorr-Cetina.md",
-    "Paradigmenwechsel.canvas",
-    "Thomas Kuhn.md",
-    "Zwischenbilanz.canvas",
     "**Positivismus**.md",
     "Konzepte/Kritische Theorie.md",
     "Konzepte/Positivismus.md",
     "Personen/Max Horkheimer.md",
-    "Kritischer Rationalismus.md",
+    "Konzepte/Kritischer Rationalismus.md",
     "Personen/Karl Popper.md",
-    "Kritischer Rationalismus.canvas",
+    "Konzepte/Kritischer Rationalismus.canvas",
     "Konzepte/Das Induktionsproblem.md",
-    "Otto Neurath.md",
-    "Logischer Positivismus.md",
-    "Moritz Schlick.md",
-    "Rudolf Carnap.md",
-    "Hermeneutik.md",
-    "Der hermeneutische Zirkel.canvas",
-    "Der hermeneutische Zirkel.md",
-    "Hans Georg Gadamer.md",
+    "Personen/Otto Neurath.md",
+    "Konzepte/Logischer Positivismus.md",
+    "Personen/Moritz Schlick.md",
+    "Personen/Rudolf Carnap.md",
+    "Konzepte/Hermeneutik.md",
+    "Konzepte/Der hermeneutische Zirkel.canvas",
+    "Konzepte/Der hermeneutische Zirkel.md",
+    "Personen/Hans Georg Gadamer.md",
     "Personen/Karl Marx.md",
     "Grundlagen sozialwissenschaftlicher Methodologie/7. Die Suche nach Unterschieden und Gemeinsamkeiten.md",
     "Personen/Wilhelm Dilthey.md",
-    "John Stuart Mill.md",
-    "Methode der Übereinstimmung.md",
-    "korrekte Methode.md",
-    "Methode des Unterschieds.md",
-    "Personen/Auguste Comte.md",
+    "Personen/John Stuart Mill.md",
+    "Konzepte/Methode der Übereinstimmung.md",
+    "Konzepte/korrekte Methode.md",
     "Konzepte/Versuchplan und Kontrolle von Störvariablen.canvas",
     "Konzepte/Die Grundidee des Experiments.canvas",
     "Konzepte/Strukturebenen sozialer Ungleichheiten.canvas",
